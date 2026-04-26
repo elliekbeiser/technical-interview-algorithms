@@ -1,6 +1,4 @@
-# technical-interview-algorithms
-
-Project Title: Technical Interview Simulation
+# Project Title: Technical Interview Simulation
 
 Full Description:
 
